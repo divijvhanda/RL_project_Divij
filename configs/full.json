@@ -1,0 +1,1 @@
+{"condition": "full", "description": "Full observation under no-early-exit rules: agent sees the full ALPACA state (cognition, CSF amyloid-beta and tau, MRI volumes, demographics).", "visible_groups": ["cognition","csf","mri","demographics"]}

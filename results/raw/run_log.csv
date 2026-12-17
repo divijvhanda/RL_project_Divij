@@ -1,0 +1,44 @@
+finished_at,run_id,status,minutes
+2026-12-15 13:51:09,full_seed0_smoke,ok,1.6
+2026-12-15 13:51:27,no_csf_seed0_smoke,ok,1.9
+2026-12-15 13:51:27,no_mri_seed0_smoke,ok,1.9
+2026-12-15 13:51:32,full_original_seed0_smoke,ok,1.9
+2026-12-15 13:52:13,cog_demo_seed0_smoke,ok,1.1
+2026-12-15 13:52:25,demo_only_seed0_smoke,ok,1.0
+2026-12-15 19:38:41,no_csf_seed0,ok,23.6
+2026-12-15 19:40:51,full_seed0,ok,25.7
+2026-12-15 19:42:24,full_original_seed0,ok,27.3
+2026-12-15 19:42:40,no_mri_seed0,ok,27.5
+2026-12-15 20:07:27,cog_demo_seed0,ok,28.8
+2026-12-15 20:08:14,demo_only_seed0,ok,27.4
+2026-12-15 20:10:50,full_original_seed1,ok,28.4
+2026-12-15 20:13:24,full_seed1,ok,30.7
+2026-12-15 20:36:20,no_csf_seed1,ok,28.9
+2026-12-15 20:37:50,no_mri_seed1,ok,29.6
+2026-12-15 20:40:27,cog_demo_seed1,ok,29.6
+2026-12-15 20:42:29,demo_only_seed1,ok,29.1
+2026-12-15 21:08:35,full_original_seed2,ok,32.2
+2026-12-15 21:12:14,full_seed2,ok,34.4
+2026-12-15 21:12:51,no_csf_seed2,ok,32.4
+2026-12-15 21:14:57,full_original_seed3,"FAILED (exit 1, see full_original_seed3.log)",2.1
+2026-12-15 21:15:53,no_mri_seed2,ok,33.4
+2026-12-15 21:37:34,full_seed3,"FAILED (exit 1, see full_seed3.log)",22.6
+2026-12-15 21:38:45,no_csf_seed3,"FAILED (exit 1, see no_csf_seed3.log)",22.9
+2026-12-15 21:45:06,cog_demo_seed2,ok,36.5
+2026-12-15 21:46:01,demo_only_seed2,ok,33.8
+2026-12-15 22:00:01,no_mri_seed3,"FAILED (exit 1, see no_mri_seed3.log)",22.5
+2026-12-15 22:00:39,cog_demo_seed3,"FAILED (exit 1, see cog_demo_seed3.log)",21.9
+2026-12-15 22:07:44,demo_only_seed3,"FAILED (exit 1, see demo_only_seed3.log)",22.6
+2026-12-15 22:17:15,full_original_seed4,ok,31.2
+2026-12-15 22:33:55,full_seed4,ok,33.9
+2026-12-15 22:35:03,no_csf_seed4,ok,34.4
+2026-12-15 22:40:06,no_mri_seed4,ok,32.4
+2026-12-15 22:45:33,cog_demo_seed4,ok,28.3
+2026-12-15 22:55:56,demo_only_seed4,ok,22.0
+2026-12-15 23:56:17,full_original_seed5,"FAILED (exit 1, see full_original_seed5.log)",5.9
+2026-12-16 00:13:03,full_seed5,ok,22.7
+2026-12-16 00:13:27,no_csf_seed5,ok,23.1
+2026-12-16 00:14:24,no_mri_seed5,ok,24.0
+2026-12-16 00:17:43,cog_demo_seed5,ok,21.4
+2026-12-16 00:27:21,demo_only_seed5,ok,14.3
+2026-12-16 14:38:44,full_original_seed6,"FAILED (exit 1, see full_original_seed6.log)",51.8

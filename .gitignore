@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+results/raw/*_smoke/
+results/raw/*_smoke.log
+.DS_Store
+
+# large zips (duplicates of results/)
+results_and_figures.zip
+results_light.zip

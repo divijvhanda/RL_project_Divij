@@ -1,0 +1,11 @@
+{
+  "condition": "full_original",
+  "description": "Reproduction of Brady & Yeh (2026): full observation, ORIGINAL episode rules.",
+  "visible_groups": [
+    "cognition",
+    "csf",
+    "mri",
+    "demographics"
+  ],
+  "rules": "original"
+}

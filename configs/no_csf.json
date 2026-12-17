@@ -1,0 +1,1 @@
+{"condition": "no_csf", "description": "Agent cannot see CSF amyloid-beta and tau (lumbar-puncture biomarkers).", "visible_groups": ["cognition","mri","demographics"]}

@@ -1,0 +1,37 @@
+{
+  "mean_return": 0.30536862051490343,
+  "mean_per_step_reward": 0.01388039184158651,
+  "mean_final_mem": -0.7618014743506228,
+  "mean_length": 22.0,
+  "termination_fraction": {
+    "horizon": 1.0,
+    "out_of_bounds": 0.0,
+    "constraint": 0.0
+  },
+  "action_rate": {
+    "AD Treatment_active": 0.808,
+    "Alpha Blocker_active": 0.154,
+    "Analgesic_active": 0.6474,
+    "Antidepressant_active": 0.099,
+    "Antihypertensive_active": 0.7789,
+    "Bone Health_active": 0.4274,
+    "Diabetes Medication_active": 0.8877,
+    "Diuretic_active": 0.9713,
+    "NSAID_active": 0.4331,
+    "No Medication_active": 0.0,
+    "Other_active": 0.8195,
+    "PPI_active": 0.9072,
+    "SSRI_active": 0.2989,
+    "Statin_active": 0.1917,
+    "Steroid_active": 0.2923,
+    "Supplement_active": 0.1594,
+    "Thyroid Hormone_active": 0.0909
+  },
+  "condition": "full",
+  "seed": 2,
+  "train_rules": "no_early_exit",
+  "eval_rules": "no_early_exit",
+  "n_patients": 1000,
+  "mean_repairs": 10.575,
+  "mean_clips": 5.128
+}

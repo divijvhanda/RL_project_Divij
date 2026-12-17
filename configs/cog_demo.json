@@ -1,0 +1,1 @@
+{"condition": "cog_demo", "description": "Low-cost view: cognitive scores and demographics only (no CSF, no MRI).", "visible_groups": ["cognition","demographics"]}

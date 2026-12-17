@@ -1,0 +1,40 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/divijvhanda/Library/CloudStorage/OneDrive-ImperialCollegeLondon/Year 5/RL/RL_Coursework/src/alpaca_ablation/train.py", line 152, in <module>
+    main()
+  File "/Users/divijvhanda/Library/CloudStorage/OneDrive-ImperialCollegeLondon/Year 5/RL/RL_Coursework/src/alpaca_ablation/train.py", line 107, in main
+    model.learn(total_timesteps=cfg["total_timesteps"], callback=CurveCallback(), progress_bar=False)
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn
+    return super().learn(
+           ^^^^^^^^^^^^^^
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 202, in collect_rollouts
+    actions, values, log_probs = self.policy(obs_tensor)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/stable_baselines3/common/policies.py", line 654, in forward
+    distribution = self._get_action_dist_from_latent(latent_pi)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/stable_baselines3/common/policies.py", line 703, in _get_action_dist_from_latent
+    return self.action_dist.proba_distribution(action_logits=mean_actions)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/stable_baselines3/common/distributions.py", line 403, in proba_distribution
+    self.distribution = Bernoulli(logits=action_logits)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/torch/distributions/bernoulli.py", line 72, in __init__
+    super().__init__(batch_shape, validate_args=validate_args)
+  File "/Users/divijvhanda/.venvs/rl/lib/python3.11/site-packages/torch/distributions/distribution.py", line 87, in __init__
+    raise ValueError(
+ValueError: Expected parameter logits (Tensor of shape (4, 17)) of distribution Bernoulli(logits: torch.Size([4, 17])) to satisfy the constraint Real(), but found invalid values:
+tensor([[nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan],
+        [nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan],
+        [nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan],
+        [nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan]])

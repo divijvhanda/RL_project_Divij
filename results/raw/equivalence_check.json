@@ -1,0 +1,15 @@
+{
+  "n_patients": 60,
+  "n_steps": 1054,
+  "max_relative_state_diff": 2.0833096593599314e-06,
+  "max_reward_diff": 5.057621821258351e-05,
+  "termination_agreement": "60/60",
+  "terminations_original": {
+    "horizon": 38,
+    "out_of_bounds": 17,
+    "constraint": 5
+  },
+  "original_ms_per_step": 9.779,
+  "batched_ms_per_patient_step": 0.47,
+  "result": "PASS"
+}

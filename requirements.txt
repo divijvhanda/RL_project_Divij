@@ -1,0 +1,12 @@
+# Tested with Python 3.11 and 3.13. Install with:  pip install -r requirements.txt
+ALPACA-DT-Sim==0.1.2        # Brady & Yeh (2026) simulator + pretrained model, MIT licence
+scikit-learn==1.6.1         # MUST match: the simulator's scalers were saved with 1.6.1
+torch==2.15.0
+stable-baselines3==2.9.2
+gymnasium==1.4.0
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+matplotlib==3.11.2
+joblib==1.6.0
+cloudpickle==3.1.3

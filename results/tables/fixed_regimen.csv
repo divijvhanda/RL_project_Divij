@@ -1,0 +1,15 @@
+condition,seed,regimen,n_drugs,frac_decisions_deviating_from_regimen,mean_drugs_differing_from_regimen,policy_return,fixed_regimen_return,fixed_regimen_final_mem
+full,0,AD Treatment;Antihypertensive;Diabetes Medication;Diuretic;NSAID;Other;PPI,7,0.9479090909090909,3.2978181818181818,-0.05811572107891488,-0.7077462237734036,-0.806801723812474
+full,1,AD Treatment;Antihypertensive;Diabetes Medication;Diuretic;NSAID;Other;PPI,7,0.9442727272727273,2.9295,0.6195006714780125,-0.7077462237734036,-0.806801723812474
+full,2,AD Treatment;Analgesic;Antihypertensive;Diabetes Medication;Diuretic;Other;PPI,7,0.9927727272727273,3.3268181818181817,0.30536862051490343,-0.5178980109750544,-0.7981699222725874
+full,4,AD Treatment;Antihypertensive;Diabetes Medication;Diuretic;NSAID;Other;PPI,7,0.9500909090909091,3.2975909090909092,0.011106166420061698,-0.7077462237734036,-0.806801723812474
+full,5,AD Treatment;Antihypertensive;Diabetes Medication;Diuretic;NSAID;Other;PPI,7,0.9905,3.214909090909091,0.1995839338665637,-0.7077462237734036,-0.806801723812474
+cog_demo,0,AD Treatment;Antidepressant;Antihypertensive;Diabetes Medication;Diuretic;Other;PPI;Thyroid Hormone,8,0.9848181818181818,2.4188636363636364,0.8954915452117578,0.013422437310391189,-0.7749229873851873
+cog_demo,1,AD Treatment;Antidepressant;Antihypertensive;Diabetes Medication;Diuretic;NSAID;Other;PPI,8,0.8657727272727272,2.5029545454545454,1.0855436010739299,-0.7847619414698097,-0.8103079421268776
+cog_demo,2,Antihypertensive;Diabetes Medication;Diuretic;Other;PPI;Thyroid Hormone,6,0.9581818181818181,3.365090909090909,1.4159657467719355,-0.31923044691359403,-0.7883886966719292
+cog_demo,4,Antidepressant;Antihypertensive;Diabetes Medication;Diuretic;Other;PPI;Thyroid Hormone,7,0.9847727272727272,3.3778636363636365,0.9446863858576205,-1.0160207035552935,-0.8176411112593923
+cog_demo,5,AD Treatment;Antihypertensive;Diabetes Medication;Diuretic;Other;PPI;Thyroid Hormone,7,0.9958636363636364,3.0753636363636363,1.9686041206867284,0.48193667719142,-0.7544438443323889
+full_original,0,Antihypertensive;Diabetes Medication;Diuretic;Other;PPI;Thyroid Hormone,6,0.9845909090909091,3.6377727272727274,2.428227833873762,-0.31923044691359403,-0.7883886966719292
+full_original,1,Analgesic;Antihypertensive;Bone Health;Diabetes Medication;Diuretic;Other;PPI;Thyroid Hormone,8,0.9887272727272727,3.5727272727272728,1.8029145092918912,-0.32043804762357586,-0.7862063468912965
+full_original,2,Antidepressant;Antihypertensive;Bone Health;Diabetes Medication;Diuretic;Other;PPI;Thyroid Hormone,8,0.9846818181818182,3.617090909090909,2.0962921120882574,-0.9717433917793258,-0.8149145187651738
+full_original,4,Antihypertensive;Bone Health;Diabetes Medication;Diuretic;Other;PPI;Steroid;Thyroid Hormone,8,0.9565454545454546,3.6507727272727273,1.3081974352280439,-0.8051234475277813,-0.8014062813466407

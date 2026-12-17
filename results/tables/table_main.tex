@@ -1,0 +1,16 @@
+\begin{tabular}{lccc}
+\toprule
+Policy & Return (11 y) & Final ADNI-Mem & Early exits$^\dagger$ \\
+\midrule
+No medication & -22.10 & -1.72 & 37\% \\
+Heuristic & -17.89 & -1.54 & 35\% \\
+Random valid & -18.08 & -1.56 & 47\% \\
+\midrule
+PPO, full obs. (original rules) & 1.91 $\pm$ 0.76 & -0.69 $\pm$ 0.03 & 69\% \\
+PPO, full obs. & 0.22 $\pm$ 0.33 & -0.77 $\pm$ 0.02 & 84\% \\
+PPO, no CSF & -0.02 $\pm$ 0.83 & -0.78 $\pm$ 0.04 & 76\% \\
+PPO, no MRI & 0.86 $\pm$ 0.62 & -0.74 $\pm$ 0.03 & 84\% \\
+PPO, cognition + demographics & 1.26 $\pm$ 0.55 & -0.72 $\pm$ 0.02 & 83\% \\
+PPO, demographics only & 1.69 $\pm$ 0.32 & -0.70 $\pm$ 0.01 & 87\% \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,22 @@
+{
+  "python": "3.11.2",
+  "platform": "macOS-26.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8,
+  "packages": {
+    "ALPACA-DT-Sim": "0.1.2",
+    "torch": "2.15.0",
+    "stable-baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.6.1"
+  },
+  "timestamp": "2026-12-15 21:08:34",
+  "run_id": "full_original_seed2",
+  "train_seconds": 1891.3,
+  "eval_seconds": 34.8,
+  "env_steps": 507904,
+  "steps_per_second": 268.5
+}

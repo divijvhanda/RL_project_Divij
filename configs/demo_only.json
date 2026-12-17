@@ -1,0 +1,1 @@
+{"condition": "demo_only", "description": "Negative control: demographics only (no cognition, CSF or MRI).", "visible_groups": ["demographics"]}

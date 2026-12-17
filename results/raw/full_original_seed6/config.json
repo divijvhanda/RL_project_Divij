@@ -1,0 +1,49 @@
+{
+  "_comment": "Shared settings. PPO follows Brady & Yeh (2026): Stable-Baselines3 PPO, 2x256 MLP, 500k timesteps, 4 parallel envs, input normalisation. Other PPO settings are SB3 2.x defaults because the paper does not report them.",
+  "cohort_type": "impaired",
+  "time_delta_months": 6.0,
+  "total_timesteps": 500000,
+  "n_envs": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "normalize_obs": true,
+  "normalize_reward": false,
+  "ppo": {
+    "learning_rate": 0.0003,
+    "n_steps": 2048,
+    "batch_size": 64,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "net_arch": [
+      256,
+      256
+    ]
+  },
+  "eval_curve_every": 25000,
+  "eval_curve_n_starts": 200,
+  "eval_curve_seed": 7,
+  "final_eval_n_starts": 1000,
+  "final_eval_seed": 42,
+  "deterministic_eval": true,
+  "_rules_comment": "'original' = ALPACA-DT-Sim 0.1.2 behaviour (invalid action -> reward -10 and episode ends; out-of-range state -> reward 0 and episode ends). 'no_early_exit' = our modification (invalid action repaired to nearest valid one; out-of-range state clipped to the ADNI bounds; every episode runs the full 22 steps).",
+  "rules": "original",
+  "condition": "full_original",
+  "description": "Reproduction of Brady & Yeh (2026): full observation, ORIGINAL episode rules.",
+  "visible_groups": [
+    "cognition",
+    "csf",
+    "mri",
+    "demographics"
+  ],
+  "seed": 6
+}
