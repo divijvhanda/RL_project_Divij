@@ -1,0 +1,13 @@
+condition,seed,group,n_patients,fraction,orig_return,orig_length,first_step_reward,forced_return,forced_final_mem
+full_original,0,ran full 11 years,321,0.321,14.7197,22.0,6.3209,14.7197,-0.2131
+full_original,0,ended: state out of range,318,0.318,6.8014,9.761,4.9174,1.1173,-0.8788
+full_original,0,ended: invalid action,361,0.361,-0.7023,5.928,2.7323,-7.3465,-0.8911
+full_original,1,ran full 11 years,278,0.278,14.1225,22.0,6.3698,14.1225,-0.2913
+full_original,1,ended: state out of range,294,0.294,7.2229,10.027,5.0112,0.8854,-0.8965
+full_original,1,ended: invalid action,428,0.428,0.6717,7.121,4.116,-5.5688,-0.8233
+full_original,2,ran full 11 years,306,0.306,14.2063,22.0,6.0293,14.2063,-0.2644
+full_original,2,ended: state out of range,300,0.3,6.8273,9.357,4.6907,0.4764,-0.9257
+full_original,2,ended: invalid action,394,0.394,0.2871,6.365,2.8779,-6.0755,-0.8258
+full_original,4,ran full 11 years,316,0.316,13.8219,22.0,6.4675,13.8219,-0.2568
+full_original,4,ended: state out of range,284,0.284,7.9324,10.046,5.2413,2.204,-0.8495
+full_original,4,ended: invalid action,400,0.4,-0.3592,6.045,3.3173,-9.2137,-0.9824

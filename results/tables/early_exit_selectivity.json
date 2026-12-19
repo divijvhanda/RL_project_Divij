@@ -1,0 +1,17 @@
+{
+  "condition": "full_original",
+  "n_seeds": 4,
+  "forced_return_quit_mean": -7.051109700347528,
+  "forced_return_completed_mean": 14.217575920071665,
+  "difference_mean": -21.268685620419195,
+  "difference_ci95": [
+    -23.737226134078504,
+    -18.800145106759885
+  ],
+  "paired_t": -27.419622889075832,
+  "p_value": 0.00010646593968526339,
+  "selective": true,
+  "forced_final_mem_quit_mean": -0.8806410107896236,
+  "forced_final_mem_completed_mean": -0.2563971218923297,
+  "forced_final_mem_difference": -0.6242438888972939
+}
